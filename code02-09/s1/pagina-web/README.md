@@ -1,7 +1,7 @@
 # UTFPR - Cornélio Procópio-PR
 # Especialização Avançada em Python
 # UC CODE02-09 - Programação Web Front-End
-Prof. Dr. Claiton de Oliveira
+Notas de Aula de Carlos G.F.E.
 
 ## Apresentação da Disciplina
 
@@ -131,6 +131,7 @@ Ex.)  Servidor HTTP Apache.
 
 **Comunicação**:  As requisições e respostas (**comunicação**) utilizam um protocolo padronizado (HTTP/HTTPS).
 
+|-|-|-|
 |Cliente<br />HTML, CSS, JS, PyScript|Comunicação HTTP<br />(Web Requests \& Responses)|Servidor<br />Python, Django, FastAPI<br />Banco de dados (SQL, SQL queries)<br />Armazenamento de dados|
 |-|-|-|
 
@@ -149,6 +150,7 @@ Sequência de eventos utilizando um navegador como cliente:
 
 O que o cliente envia basicamente?
 
+|-|-|
 |**Método de comunicação**|**GET**:  ler<br />**POST**:  criar<br />**PUT/PATCH**:  atualizar<br />**DELETE**:  remover|
 |-|-|
 |**URL/Endpoint**|Endereço exato do recurso|
@@ -157,6 +159,7 @@ O que o cliente envia basicamente?
 
 O que o servidor responde basicamente?
 
+|-|-|
 |**Status Code**|Exemplos: <br />**200**:  OK <br />**3XX**:  Redirecionamento<br />**404**:  Não encontrado <br />**500**:  Erro no servidor|
 |-|-|
 |**Headers**|Metadados (cache, tipo, tamanho, cookies)|
