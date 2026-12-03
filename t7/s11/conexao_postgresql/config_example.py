@@ -1,0 +1,8 @@
+# Dicionário = {"chave": "valor"}
+DB_CONFIG = {
+    "host": "localhost",
+    "database": "postgres",
+    "user": "",
+    "password": "",
+    "port": "5432"
+}
