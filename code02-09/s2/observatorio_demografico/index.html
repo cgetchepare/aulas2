@@ -20,11 +20,49 @@
         <h2>Painel de Indicadores Gerais</h2>
         <section>
             <h3>Principais Métricas</h3>
+            <article>
+                <h4>População Coletada</h4>
+                <p id="card-coletada">Carregando...</p>
+            </article>
+            <article>
+                <h4>População Imputada</h4>
+                <p id="card-imputada">Carregando...</p>
+            </article>
+            <article>
+                <h4>População Total</h4>
+                <p id="card-total">Carregando...</p>
+            </article>
             <p>Aqui ficarão nossos cards de população total</p>
         </section>
         <section>
-            <h3>Análise Gráfica</h3>
-            <p>Área destinada aos gráficos gerados pelo Python</p>
+            <h3>Análise Detalhada por Município</h3>
+            <table>
+                <caption>
+                    Tabela demográfica contendo a população coletada, imputada e total por município.
+                </caption>
+                <thead>
+                    <tr>
+                        <th scope="col">UF</th>
+                        <th scope="col">Código Município</th>
+                        <th scope="col">Nome do Município</th>
+                        <th scope="col">Pop. Coletada</th>
+                        <th scope="col">Pop. Imputada</th>
+                        <th scope="col">Pop. Total</th>
+                    </tr>
+                </thead>
+                <tbody id="dados-municipios">
+                    <tr>
+                        <td>PR</td>
+                        <td>4113700</td>
+                        <td>Londrina</td>
+                        <td>550000</td>
+                        <td>5965</td>
+                        <td>555965</td>
+                    </tr>
+                </tbody>
+            </table>
+            <!-- <h3>Análise Gráfica</h3> -->
+            <!-- <p>Área destinada aos gráficos gerados pelo Python</p> -->
         </section>
     </main>
     <footer>
