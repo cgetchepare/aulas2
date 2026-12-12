@@ -5,6 +5,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Observatório Demográfico</title>
+    <!-- Carregamento do WebAssembly -->
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <!-- Carregamento de pacotes -->
+    <py-config>
+        packages = ["pandas"]
+    </py-config>
 </head>
 
 <body>
@@ -12,8 +19,35 @@
         <h1>Observatório Demográfico</h1>
         <p>Análise de dados públicos do IBGE - Censo 2022</p>
     </header>
+    <!-- Aside -->
     <aside>
         <h2>Filtros de Pesquisa</h2>
+        <form>
+            <!-- Grupo 1: Seleção de UF -->
+            <div>
+                <label for="filtro-uf">Filtrar por UF:</label>
+                <select id="filtro-uf">
+                    <option value="TODOS">-- Todos os Estados --</option>
+                    <option value="RS">Rio Grande do Sul</option>
+                    <option value="SC">Santa Catarina</option>
+                    <option value="PR">Paraná</option>
+                    <option value="SP">São Paulo</option>
+                    <option value="RJ">Rio de Janeiro</option>
+                </select>
+            </div>
+            <!-- Grupo 2: Busca por Município -->
+            <div>
+                <label for="busca-municipio">Buscar por Município:</label>
+                <input type="text" id="busca-municipio" placeholder="Digite o nome da cidade...">
+            </div>
+            <!-- Grupo 3: Upload de Arquivo Local -->
+            <div>
+                <!-- <label>Carregar Arquivo CSV do Censo 2022 - IBGE</label> -->
+                <label for="upload-csv">Carregar *.csv:</label>
+                <input type="file" id="upload-csv" accept=".csv">
+            </div>
+            <button type="button" id="btn-processar">Processar Dados</button>
+        </form>
         <!-- Aqui serão inseridos formulários futuramente... -->
     </aside>
     <main>
@@ -79,6 +113,8 @@
             Diretoria de Pesquisas - DPE - Coordenação Técnica do Censo Demográfico - CTD -->
         </p>
     </footer>
+    <script type="py" src="main.py"></script>
+    <!-- <script type="py">import pandas as pd</script> -->
 </body>
 
 </html>
